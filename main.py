@@ -821,7 +821,6 @@ class App(tk.Tk):
 
 
 if __name__ == "__main__":
-    # dica: se estiver empacotado (PyInstaller), evita escalonar DPI estranho
     try:
         from ctypes import windll
         windll.shcore.SetProcessDpiAwareness(1)
